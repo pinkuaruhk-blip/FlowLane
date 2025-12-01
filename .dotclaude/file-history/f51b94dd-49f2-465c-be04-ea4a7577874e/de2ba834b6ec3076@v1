@@ -1,0 +1,24 @@
+# InstantDB
+NEXT_PUBLIC_INSTANT_APP_ID=f0827431-76de-4f51-a2c3-bae2e1558bcc
+INSTANT_ADMIN_KEY=5f47e9fb-c3f7-4397-a6c3-3e8f640b158e
+
+# Owner email (for permissions)
+OWNER_EMAIL=knlee802@gmail.com
+
+# App URL (for email links and form links)
+NEXT_PUBLIC_APP_URL=https://preview-rrwyydajbhzw.share.sandbox.dev
+
+# Default Email Settings
+DEFAULT_FROM_EMAIL=student.system@klobsterltd.com
+DEFAULT_FROM_NAME=手作之店/pinkuaru 同事
+
+# n8n
+N8N_EVENTS_URL=https://n8n.ainow.biz/webhook/card-events
+N8N_EMAIL_URL=https://n8n.ainow.biz/webhook/send-email
+N8N_SEND_EMAIL_WEBHOOK_URL=https://n8n.ainow.biz/webhook/send-email
+N8N_SHARED_SECRET=your_n8n_secret_here
+
+# Formbricks (optional)
+FORMBRICKS_SHARED_SECRET=930c1ae2eea421fc1d4e2a56fc5a07b6
+FORMBRICKS_API_KEY=930c1ae2eea421fc1d4e2a56fc5a07b6
+FORMBRICKS_API_HOST=https://app.formbricks.com
